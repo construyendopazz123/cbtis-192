@@ -1,0 +1,45 @@
+h2{
+  text-align: center;
+  color: #545454;
+}
+
+/* ====== Formulario de login y registro ====== */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 15px;
+  background: #c4d8e6;
+  border-radius: 10px;
+}
+
+form label {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+form input[type="submit"] {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+form input[type="submit"]:hover {
+  background-color: #2980b9;
+}

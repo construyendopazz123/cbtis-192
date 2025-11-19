@@ -1,0 +1,97 @@
+/* ====== Main ====== */
+main {
+  max-width: 800px;          /* ancho máximo del área de chat */
+  margin: 40px auto;         /* centra horizontalmente */
+  padding: 20px;
+  background: #f7f9fa;       /* color de fondo suave */
+  border-radius: 12px;       /* esquinas redondeadas */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* sombra ligera */
+}
+
+main h2,h4{
+  color: #545454;
+  text-align: center;
+  margin: 40px;
+}
+/* ====== Formulario de envío ====== */
+form textarea {
+  width: 97.5%;
+  border: 1px solid #ccc;
+  border-radius: 10px;       /* esquinas redondeadas */
+  padding: 10px;
+  font-size: 16px;
+  resize: none;              /* evita que el usuario cambie el tamaño */
+}
+
+form input[type="submit"] {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+form input[type="submit"]:hover {
+  background-color: #2980b9;
+}
+
+
+/* Contenedor de mensajes en columna */
+#mensajes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;              /* separación entre burbujas */
+  margin-top: 20px;
+}
+
+.mensaje a{
+  text-decoration: none;
+  color: #888;
+}
+
+/* Burbuja base */
+.mensaje {
+  max-width: 70%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  background: #ffffff;
+  word-wrap: break-word;
+}
+
+/* Propio: a la derecha */
+.mensaje.propio {
+  background: #dff3dd;
+  align-self: flex-end;   /* empuja la burbuja a la derecha */
+  text-align: right;
+}
+
+/* Ajeno: a la izquierda */
+.mensaje.ajeno {
+  background: #ffffff;
+  align-self: flex-start; /* empuja la burbuja a la izquierda */
+  text-align: left;
+}
+
+/* Tipografía dentro de la burbuja */
+.mensaje strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #2d6b3a;
+}
+
+.mensaje small {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 2px;
+}
+
+.mensaje p {
+  margin: 8px 0 0;
+  line-height: 1.4;
+}

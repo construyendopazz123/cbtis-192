@@ -1,0 +1,34 @@
+main{
+  background-color: white;
+  color: #545454;
+  text-align: center;
+  padding: 10px;
+  margin: 20px;
+}
+
+/* ====== Listas de contenido ====== */
+.lista-libros, .lista-videos, .lista-podcasts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.libro-item, .video-item, .podcast-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px;
+}
+
+.portada, .thumbnail {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.titulo {
+  margin-top: 8px;
+  font-size: 16px;
+  text-align: center;
+}

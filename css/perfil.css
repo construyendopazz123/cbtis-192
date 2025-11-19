@@ -1,0 +1,64 @@
+/* Mensaje principal */
+.mensaje-paz {
+  background-color: #c4d8e6; /*Establece color de fondo*/
+  padding: 30px; /*Establece el espacio interno*/
+  text-align: center;
+}
+
+.mensaje { /*Estilos para la clase mensaje*/
+  background-color: #ffffff;
+  color: #737373;
+  width: 50%;
+  margin: 0 auto;
+  padding: 15px;
+  border-radius: 16px; /*Redondea los bordes*/
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /*Establece sombras ligeras al borde del elemento*/
+  text-align: center;
+}
+
+/* Bienvenida y acceso rápido */
+.bienvenida { /*Estilos para la seccion Biendada*/
+  color: #737373;
+  padding: 10px;
+  text-align: center;
+}
+
+.bienvenida p{font-size: 20px;}
+.bienvenida h2{font-size: 28px;}
+
+.acceso-rapido { /*Estilos para los accesos rapidos*/
+  background-color: #ffffff;
+  padding: 10px;
+  text-align: left;
+  margin-left: 20px; /*establece un marges del lado izquierdo*/
+  color: #545454;
+}
+
+.opciones { /*Estilos para la clase opciones*/
+  display: flex; /*Hace que el contener sea flexible*/
+  justify-content: space-around; /*Distribuye los elementnos dentro del contener de manera equitativa*/
+  margin-top: 20px; /*Crea un margen en la parte superior del elemento,
+   dejando un espacio con los otros elementos que se encuentren encima de el*/
+}
+
+/* Estilos para las tarjetas de acceso rápido */
+.biblioteca, .foro, .actividades, .diario { /*Se unen las clases con el estilo que 
+  tendran en comun para reducir codigo*/
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1); /*Crea sombras suaves alrededor del contener*/
+  width: 10%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;              /*Define el grosos de la letra*/
+}
+/*Se defienen los colores de fondo y de letra de las clases de acceso rapido*/
+.biblioteca { background-color: #bde1c0;}
+.foro       { background-color: #f8c9cb;}
+.actividades{ background-color: #f8e08d;  }
+.diario     { background-color: #c7dff4;  }
+
+.biblioteca a{  text-decoration: none; color: #76ad11; }
+.foro a{  text-decoration: none; color: #ff8196;  }
+.actividades a{  text-decoration: none; color: #e1a04a; }
+.diario a{  text-decoration: none; color: #48a4c7; }

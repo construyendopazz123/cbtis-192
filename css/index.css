@@ -1,0 +1,42 @@
+/* General reset y tipografía */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Centrado del contenido principal */
+main {
+    text-align: center;
+    padding: 20px 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+/* ====== Main y secciones ====== */
+main h1 {
+  font-size: 28px;
+  color: #2b3b47;
+  margin-bottom: 20px;
+}
+
+main h2 {
+  font-size: 24px;
+  color: #2b3b47;
+  margin-bottom: 20px;
+}
+main p {
+  font-size: 18px;
+  color: #2b3b47;
+  margin-bottom: 20px;
+}
+/* Imagen dentro del main */
+main img {
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}

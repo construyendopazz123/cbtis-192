@@ -1,0 +1,132 @@
+/* contacto.css */
+.clase1 {
+  background-color: #ffffff;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;     /* Apila verticalmente */
+  align-items: center;        /* Centra horizontalmente */
+  justify-content: center;    /* Centra verticalmente */
+}
+
+.contenido-texto h1 {
+  font-size: 2.5em;
+  color: #545454;
+  margin-bottom: 10px;
+}
+
+.contenido-texto h3 {
+  font-size: 1.2em;
+  color: #545454;
+  margin-bottom: 30px;
+}
+
+/* Botón general de biblioteca */
+.boton{
+  display: flex;               /* Flexbox para íconos y texto */
+  align-items: center;         /* Centra verticalmente */
+  gap: 10px;                   /* Espacio entre ícono y texto */
+  padding: 10px 20px;          /* Espaciado interno */
+  background-color: #f9a7a7;   /* Fondo verde claro */
+  color: white;              /* Texto gris oscuro */
+  font-size: 20px;                /*Define el tamaño de la letra*/
+  font-weight: bold;              /*Define el grosos de la letra*/
+  border: none;                /* Sin borde */
+  border-radius: 5px;          /* Bordes redondeados */
+  cursor: pointer;            /* Cursor tipo botón */
+}
+
+/* Efecto hover del botón de biblioteca */
+.boton:hover {
+  background-color: #f9a7a7;   /* Color más oscuro al pasar el mouse */
+}
+
+
+
+/* Modal base */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5);
+}
+
+/* Contenido del modal */
+.modal-contenido {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Botón cerrar */
+.cerrar {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cerrar:hover {
+  color: #000;
+}
+
+/* Estilos del formulario */
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #2980b9;
+}
+
+.contacto-info {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.recuadro-contacto {
+  background-color: #c4d8e6; /* Azul vibrante */
+  color: #545454;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.dato-contacto {
+  font-size: 1.2em;
+  margin: 10px 0;
+  font-weight: bold;
+}
